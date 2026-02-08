@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موسوعة التميز: المتتاليات العددية 2026</title>
+    
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Amiri:wght@400;700&display=swap');
+        body { font-family: 'Cairo', sans-serif; background-color: #e9ecef; margin: 0; padding: 10px; color: #333; }
+        .lesson-container { max-width: 1000px; margin: 20px auto; background: #fff; padding: 40px; border-radius: 20px; box-shadow: 0 15px 35px rgba(0,0,0,0.2); border-left: 10px solid #1a237e; border-right: 10px solid #1a237e; }
+        .header { text-align: center; border-bottom: 5px double #1a237e; margin-bottom: 30px; padding-bottom: 20px; }
+        .header h1 { font-family: 'Amiri', serif; color: #1a237e; font-size: 32px; }
+        .page-content { display: none; animation: fadeIn 0.6s ease; }
+        .page-content.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; transform: scale(0.98); } to { opacity: 1; transform: scale(1); } }
+        .title { color: #c62828; border-bottom: 2px solid #c62828; display: inline-block; margin: 20px 0; font-size: 26px; font-weight: bold; }
+        .box { background: #f8f9fa; border: 1px solid #dee2e6; border-right: 8px solid #1a237e; padding: 20px; margin: 20px 0; border-radius: 10px; }
+        .formula-box { background: #fff9c4; border: 2px solid #fbc02d; padding: 20px; text-align: center; font-size: 1.3em; margin: 15px 0; border-radius: 15px; color: #000; box-shadow: 2px 2px 10px rgba(0,0,0,0.05); }
+        .important-note { background: #e8f5e9; border-right: 8px solid #2e7d32; padding: 15px; margin: 15px 0; font-weight: bold; }
+        .nav-buttons { display: flex; justify-content: space-between; margin-top: 40px; }
+        .btn { padding: 15px 35px; border: none; border-radius: 10px; cursor: pointer; font-weight: bold; font-size: 18px; transition: 0.3s; }
+        .btn-next { background: #1a237e; color: white; }
+        .btn-next:hover { background: #0d174a; }
+        .btn-prev { background: #bdc3c7; color: #2c3e50; }
+        .page-indicator { text-align: center; font-weight: bold; margin-top: 20px; font-size: 1.1em; color: #1a237e; }
+        .btn-download { position: fixed; bottom: 30px; left: 30px; background: #c62828; color: white; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 30px; box-shadow: 0 5px 15px rgba(0,0,0,0.4); z-index: 1000; }
+        li { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="lesson-container">
+    <div class="header">
+        <h1>الدليل الكامل للتفوق في المتتاليات العددية</h1>
+        <p>إعداد شامل لجميع الحالات الواردة في البكالوريا</p>
+    </div>
+
+    <div id="page1" class="page-content active">
+        <h2 class="title">1. مفتاح المجموع: عدد الحدود</h2>
+        <p>الخطأ في عدد الحدود يعني ضياع نقطة المجموع كاملة. إليك القاعدة الذهبية:</p>
+        <div class="formula-box">
+            \( \text{عدد الحدود} = (\text{دليل الحد الأخير} - \text{دليل الحد الأول}) + 1 \)
+        </div>
+        <div class="box">
+            <strong>أمثلة تطبيقية:</strong>
+            <ul>
+                <li>من \( u_0 \) إلى \( u_n \): عدد الحدود هو \( (n - 0) + 1 = \mathbf{n+1} \).</li>
+                <li>من \( u_1 \) إلى \( u_n \): عدد الحدود هو \( (n - 1) + 1 = \mathbf{n} \).</li>
+                <li>من \( u_3 \) إلى \( u_{2n+1} \): عدد الحدود هو \( (2n+1 - 3) + 1 = \mathbf{2n-1} \).</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="page2" class="page-content">
+        <h2 class="title">2. أسرار اتجاه تغير المتتاليات</h2>
+        <div class="box">
+            <strong>أ) المتتالية الحسابية:</strong> إشارة الأساس \( r \) تحسم الأمر:
+            <ul>
+                <li>\( r > 0 \): متزايدة تماماً.</li>
+                <li>\( r < 0 \): متناقصة تماماً.</li>
+                <li>\( r = 0 \): ثابتة.</li>
+            </ul>
+        </div>
+        <div class="box">
+            <strong>ب) المتتالية الهندسية (بفرض \( u_n > 0 \)):</strong>
+            <ul>
+                <li>\( q > 1 \): متزايدة تماماً.</li>
+                <li>\( 0 < q < 1 \): متناقصة تماماً.</li>
+                <li>\( q = 1 \): ثابتة.</li>
+                <li>إذا كان \( q < 0 \): المتتالية <b>غير رتيبة</b> (تتذبذب إشارتها).</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="page3" class="page-content">
+        <h2 class="title">3. خاصية الأوساط (لثلاثة حدود متعاقبة)</h2>
+        <p>نستخدمها عندما يعطينا المجموع أو الجداء لثلاثة حدود متتابعة \( a, b, c \):</p>
+        <div class="box">
+            <strong>الوسط الحسابي:</strong> \( a + c = 2b \)
+            <p style="font-size: 0.9em; color: #666;">مثال: إذا كان \( u_1 + u_2 + u_3 = 15 \)، فإن \( 3u_2 = 15 \) أي \( u_2 = 5 \).</p>
+        </div>
+        <div class="box">
+            <strong>الوسط الهندسي:</strong> \( a \times c = b^2 \)
+            <p style="font-size: 0.9em; color: #666;">مثال: إذا كان \( u_1 \times u_2 \times u_3 = 8 \)، فإن \( u_2^3 = 8 \) أي \( u_2 = 2 \).</p>
+        </div>
+    </div>
+
+    <div id="page4" class="page-content">
+        <h2 class="title">4. قوانين المجاميع (المستوى الاحترافي)</h2>
+        <div class="formula-box">
+            <strong>مجموع حسابية:</strong> <br>
+            \( S_n = \frac{(n-p+1)}{2} (u_p + u_n) \) <br>
+            (عدد الحدود ÷ 2) × (الحد الأول + الحد الأخير)
+        </div>
+        <div class="formula-box">
+            <strong>مجموع هندسية:</strong> <br>
+            \( S_n = u_p \times \frac{q^{\text{عدد الحدود}} - 1}{q - 1} \) <br>
+            (أول حد في المجموع) × [(الأساس^عدد الحدود - 1) ÷ (الأساس - 1)]
+        </div>
+        <div class="important-note">تنبيه: تأكد من حفظ قانون المجموع الشهير للمتتالية الثابتة: \( S = \text{عدد الحدود} \times \text{القيمة الثابتة} \).</div>
+    </div>
+
+    <div id="page5" class="page-content">
+        <h2 class="title">5. البرهان بالتراجع (المنهجية)</h2>
+        <p>لإثبات الخاصية \( P(n) \):</p>
+        <div class="box">
+            1. <strong>التحقق:</strong> نضع \( n = 0 \) ونتأكد من صحة \( P(0) \). (نكتب: "الخاصية محققة من أجل \( n=0 \)")
+            <br>2. <strong>الفرضية:</strong> نفرض أن \( P(n) \) صحيحة من أجل \( n \).
+            <br>3. <b>الوراثة:</b> نبرهن صحة \( P(n+1) \). (نستخدم غالباً اتجاه تغير الدالة المرفقة \( f \) لتسهيل البرهان).
+        </div>
+    </div>
+
+    <div id="page6" class="page-content">
+        <h2 class="title">6. العلاقة بين المتتالية والدالة</h2>
+        <div class="box">
+            إذا كانت \( u_{n+1} = f(u_n) \):
+            <ul>
+                <li>إذا كانت \( f \) متزايدة، فإن \( (u_n) \) تكون رتيبة (إما متزايدة دائماً أو متناقصة دائماً).</li>
+                <li>النهاية المحتملة \( L \) للمتتالية هي حل للمعادلة \( f(L) = L \).</li>
+                <li>لتمثيل الحدود بيانيا، نستخدم المنصف الأول \( y = x \).</li>
+            </ul>
+        </div>
+        
+    </div>
+
+    <div id="page7" class="page-content">
+        <h2 class="title">7. نهاية الأساس \( q^n \) (مهم جداً)</h2>
+        <p>تحديد نهاية المتتالية الهندسية يعتمد كلياً على قيمة \( q \):</p>
+        <div class="box">
+            <ul>
+                <li>إذا كان \( q > 1 \): فإن \( \lim q^n = +\infty \) (متباعدة).</li>
+                <li>إذا كان \( q = 1 \): فإن \( \lim q^n = 1 \) (ثابتة).</li>
+                <li>إذا كان \( -1 < q < 1 \): فإن \( \lim q^n = 0 \) (<b>متقاربة</b>).</li>
+                <li>إذا كان \( q \le -1 \): النهاية غير موجودة.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="page8" class="page-content">
+        <h2 class="title">8. المتتاليات المتجاورة ومبرهنة الحصر</h2>
+        <div class="box">
+            <strong>المتجاورتان:</strong> \( (u_n) \) تزيد، \( (v_n) \) تنقص، و \( \lim(u_n - v_n) = 0 \).
+            <br><b>النتيجة:</b> لهما نفس النهاية.
+        </div>
+        <div class="box">
+            <strong>مبرهنة الحصر:</strong> إذا كان \( v_n \le u_n \le w_n \) وكان لـ \( v_n \) و \( w_n \) نفس النهاية \( L \)، فإن \( \lim u_n = L \).
+        </div>
+        <div class="important-note">خلاصة التفوق: "المتتالية المحدودة والرتيبة هي حتماً متقاربة".</div>
+    </div>
+
+    <div class="nav-buttons">
+        <button class="btn btn-prev" onclick="nav(-1)" id="b1" disabled>السابق</button>
+        <button class="btn btn-next" onclick="nav(1)" id="b2">التالي</button>
+    </div>
+    <div class="page-indicator" id="ind">الصفحة 1 من 8</div>
+</div>
+
+<a href="#" class="btn-download" onclick="window.print()">📥</a>
+
+<script>
+    let c = 1;
+    function nav(s) {
+        document.getElementById(`page${c}`).classList.remove('active');
+        c += s;
+        document.getElementById(`page${c}`).classList.add('active');
+        document.getElementById('b1').disabled = (c === 1);
+        document.getElementById('b2').disabled = (c === 8);
+        document.getElementById('ind').innerText = `الصفحة ${c} من 8`;
+        window.scrollTo(0,0);
+    }
+</script>
+
+</body>
+</html>
